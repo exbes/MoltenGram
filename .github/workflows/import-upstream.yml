@@ -1,0 +1,14 @@
+﻿name: Import upstream canary
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Mirror canary from upstream
+        run: |
+          git clone --branch canary --single-branch https://github.com/AltSquad/MoltenGram.git upstream
+          cd upstream
+          git push --force https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git canary:refs/heads/canary
