@@ -1,4 +1,4 @@
-﻿name: Import upstream canary
+name: Import upstream canary
 on:
   workflow_dispatch:
 permissions:
@@ -11,4 +11,4 @@ jobs:
         run: |
           git clone --branch canary --single-branch https://github.com/AltSquad/MoltenGram.git upstream
           cd upstream
-          git push --force https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git canary:refs/heads/canary
+          git push --force https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git refs/heads/canary:refs/heads/canary
