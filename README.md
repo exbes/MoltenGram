@@ -17,6 +17,11 @@ Open-source Telegram client for Android with Material 3 Expressive UI and Python
 
 </div>
 
+> [!IMPORTANT]
+> **Fork note:** this repository is a canary fork with MaterialGlass stabilization and optimization fixes.
+> The full report — what was broken, what changed and how to verify — is in [MATERIALGLASS_FIXES.md](MATERIALGLASS_FIXES.md).
+> Fixes live in the [`canary-fix`](https://github.com/exbes/MoltenGram/tree/canary-fix) branch (`4a31b8d`).
+
 ## About
 
 MoltenGram is a fork of [NagramX](https://github.com/risin42/NagramX) and [exteraless](https://github.com/exteraless/exteraless), based on Telegram for Android 13.4.4. It brings Material 3 Expressive styling, optional AGSL Liquid Glass shaders, and a permission-gated Python plugin engine compatible with exteraGram plugins.
